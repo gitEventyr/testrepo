@@ -8,3 +8,4 @@
 
 Открыть: откройте `prototype/index.html` в браузере или запустите `python3 -m http.server -d prototype 8000`
 и перейдите на http://localhost:8000.
+Проверка TASK-2643: Бета
